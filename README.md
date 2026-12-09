@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="icon.png" alt="Elvenide's HUD Stats" width="128" height="128" />
+</p>
+
 # Elvenide's HUD Stats
 
 **Elvenide's HUD Stats** is a lightweight HUD enhancement for **Main Sequence** that displays live FPS and total save play time in the bottom-right corner alongside the game version, built with UE4SS Lua.
